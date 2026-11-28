@@ -60,6 +60,67 @@ Every pharmacy buys drugs from suppliers and bills insurers for what it dispense
 
 | Platform | Type | Access | Best For |
 |----------|------|--------|----------|
+<!-- 🧠 HERO SECTION -->
+<!-- ======================================== -->
+<h1 align="center">RxAuditwise</h1>
+<p align="center">
+  Pharmacy Purchase Reconciliation, Automated
+</p>
+<p align="center">
+  <a href="https://software.rxauditwise.com/">
+    <img src="https://img.shields.io/badge/Launch-Web_App-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  </a>
+  <a href="https://rxauditwise.com/download/RxAuditwise-Setup-1.0.0.exe">
+    <img src="https://img.shields.io/badge/Download-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white"/>
+  </a>
+</p>
+<p align="center">
+  ⚡ Fast • 🎯 NDC-Level Accuracy • 🔒 Multi-Tenant Secure • 🌐 Web + Desktop
+</p>
+
+---
+
+<!-- ======================================== -->
+<!-- 📸 PRODUCT PREVIEW -->
+<!-- ======================================== -->
+## Product Preview
+
+<p align="center">
+  <img src="https://software.rxauditwise.com/icon.png" width="10%" />
+</p>
+
+---
+
+<!-- ======================================== -->
+<!-- 🚀 VALUE PROPOSITION -->
+<!-- ======================================== -->
+## Why RxAuditwise?
+
+Every pharmacy buys drugs from suppliers and bills insurers for what it dispenses. Those two numbers should match — RxAuditwise checks that they do, automatically, at the individual NDC level, and flags every discrepancy before it becomes a shrinkage problem or a billing dispute.
+
+- ⚡ Reconcile thousands of NDCs in seconds, not a manual spreadsheet cross-check
+- 🎯 Every drug flagged **OK**, **OVER**, or **SHORT** — no ambiguity about what needs attention
+- 🧠 Auto-detects file formats and columns from your suppliers — and asks before guessing when it can't
+- 📊 Ten specialized views: full results, insurer totals, dollar-value reconciliation, MFP tracking, and more
+- 📤 Export to CSV, Excel, or PDF from any view, matching exactly what's on your screen
+- 🔒 Multi-tenant, license-code-gated access — each pharmacy sees only its own data
+- 🌐 Use it from any browser, or install the Windows desktop app
+
+---
+
+<!-- ======================================== -->
+<!-- 📥 ACCESS / DOWNLOAD -->
+<!-- ======================================== -->
+## Access the Platform
+
+<p align="center">
+  Choose your preferred environment and get started instantly.
+</p>
+
+### Desktop & Web Distribution
+
+| Platform | Type | Access | Best For |
+|----------|------|--------|----------|
 | 🪟 **Windows** | Native | [Download](https://rxauditwise.com/download/RxAuditwise-Setup-1.0.0.exe) | Large reconciliations, offline use |
 | 🌐 **Web App** | Browser | [Launch](https://software.rxauditwise.com/) | Quick access, no install, always current |
 
@@ -142,3 +203,7 @@ Every pharmacy buys drugs from suppliers and bills insurers for what it dispense
 ---
 
 *This repository contains the RxAuditwise source code and is intended for internal use.*
+
+---
+
+**Live:** [software.rxauditwise.com](https://software.rxauditwise.com) · Developed by [Zaheer Abbas](https://github.com/zaheerabas) (client project) · [LinkedIn](https://www.linkedin.com/in/iamzaheerabbas)
